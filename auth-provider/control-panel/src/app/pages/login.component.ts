@@ -10,7 +10,7 @@ import { ApiService, errorMessage } from '../services/api.service';
     <main class="auth-page">
       <div class="auth-frame">
         <figure class="login-art">
-          <img src="/scaean-gate-login.png" alt="An ancient fortified gate guarded by an assembled army" />
+          <img src="/scaean-gate-login.jpg" alt="A Renaissance enamel of the Trojan Horse outside the gate of Troy, with Laocoön striking it with his spear" />
         </figure>
         <section class="auth-card">
           <div class="sigil" aria-hidden="true"><span>SG</span></div>
